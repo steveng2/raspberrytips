@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raspberry pie sheetsheet</title>
+
+    <p>This  site is currently being built</p>
+</head>
+<body>
+    
+<style>
+  table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #e8f5e9;
+    font-family: Arial, sans-serif;
+  }
+
+  th,
+  td {
+    border: 1px solid #9e9e9e;
+    padding: 10px 14px;
+    text-align: left;
+  }
+
+  th {
+    background-color: #c8e6c9;
+  }
+</style>
+
+<table>
+  <thead>
+    <tr>
+      <th>Command</th>
+      <th>What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><code>pwd</code></td><td>Shows the current folder.</td></tr>
+    <tr><td><code>ls -la</code></td><td>Lists files, including hidden ones.</td></tr>
+    <tr><td><code>cd /var/www/html</code></td><td>Opens the common web-root folder.</td></tr>
+    <tr><td><code>sudo apt update</code></td><td>Refreshes the package list.</td></tr>
+    <tr><td><code>sudo apt upgrade</code></td><td>Installs available system updates.</td></tr>
+    <tr><td><code>sudo systemctl status nginx</code></td><td>Checks whether Nginx is running.</td></tr>
+    <tr><td><code>sudo systemctl restart nginx</code></td><td>Restarts Nginx.</td></tr>
+    <tr><td><code>sudo nginx -t</code></td><td>Checks the Nginx configuration for errors.</td></tr>
+    <tr><td><code>sudo journalctl -u nginx -n 50</code></td><td>Shows the latest 50 Nginx log lines.</td></tr>
+    <tr><td><code>df -h</code></td><td>Shows available disk space.</td></tr>
+    <tr><td><code>free -h</code></td><td>Shows memory use.</td></tr>
+    <tr><td><code>hostname -I</code></td><td>Shows the Pi’s local IP address.</td></tr>
+    <tr><td><code>sudo reboot</code></td><td>Restarts the Raspberry Pi.</td></tr>
+    <tr><td><code>sudo shutdown now</code></td><td>Shuts down the Pi safely.</td></tr>
+  </tbody>
+</table>
+
+
+</body>
+</html>
